@@ -1,8 +1,12 @@
 # Progressive Approach for SNP Calling and Haplotype Assembly Using SMRT Data
 
+The
 
-This is so
+1. Download software package: [run.class](https://github.com/guofeieileen/SMRT/blob/master/run.class);
 
+2. Download small example: [here](https://github.com/guofeieileen/SMRT/blob/master/example);
+
+type the command
 1 download software
 
 2 download small block
@@ -77,4 +81,3 @@ NIST Human HG003 NA24149 (Ashkenazim Trio Father) PacBio dataset coverage on NCB
 NIST Human HG004 NA24143 (Ashkenazim Trio Mother) PacBio dataset coverage on NCBI FTP site [here](ftp://ftp-trace.ncbi.nih.gov/giab/ftp/data/AshkenazimTrio/HG004_NA24143_mother/PacBio_MtSinai_NIST/).
 
  
-

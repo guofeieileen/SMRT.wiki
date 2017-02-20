@@ -4,7 +4,7 @@ The
 
 1. Download software package: [run.class](https://github.com/guofeieileen/SMRT/blob/master/run.class);
 
-2. Download small example: [here](https://github.com/guofeieileen/SMRT/blob/master/example);
+2. Download small example: [here](https://github.com/guofeieileen/SMRT/blob/master/example.zip);
 
 type the command
 1 download software

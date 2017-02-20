@@ -1,6 +1,24 @@
-Progressive Approach for SNP Calling and Haplotype Assembly Using SMRT Data
 
-1.Data
+This is so
+
+1 download software
+
+2 download small block
+
+3 mingling
+
+download software java
+
+
+download read...
+
+
+try program  on  small block
+
+instruction  system memory
+
+linux  our
+
 
 [run](https://github.com/guofeieileen/SMRT/blob/master/run.class)
 

@@ -6,10 +6,15 @@
 
 3. Type command: java -Xmx5G run p1 p2 p3 p4 p5
 
-p1: [read file](https://github.com/guofeieileen/SMRT/blob/master/block.sam)
-p2: [reference file](ftp://ftp.broadinstitute.org/pub/seq/references/Homo_sapiens_assembly19.fasta)			p3: [snp database]();
-p4: result path
-p5: chromosome ID 
+* p1: read block;
+
+* p2: [reference sequence](ftp://ftp.broadinstitute.org/pub/seq/references/Homo_sapiens_assembly19.fasta);
+
+* p3: [snp database]();
+
+* p4: result path;
+
+* p5: chromosome ID;
 
 
 

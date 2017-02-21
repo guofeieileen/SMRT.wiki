@@ -1,6 +1,6 @@
 # Progressive Approach for SNP Calling and Haplotype Assembly Using SMRT Data
 
-## Software
+### Software
 
 1. Download software package: [run.class](https://github.com/guofeieileen/SMRT/blob/master/run.class)
 
@@ -33,14 +33,14 @@
   * 32GB RAM
 
 
-## Data
+### Data
 
 * PacBio sequencing data on NA12878 (Accession: SRX638310): [here](ftp://ftp.ncbi.nlm.nih.gov/1000genomes/ftp/phase3/integrated_sv_map/supporting/pacbio/)
 
 * NIST Human data on NA24385 (Ashkenazim Trio Son: HG002): [here](ftp://ftp-trace.ncbi.nih.gov/giab/ftp/data/AshkenazimTrio/HG002_NA24385_son/PacBio_MtSinai_NIST/)
 
 
-## Result
+### Result
 
 * Simulation data: [chromosome 1](https://github.com/guofeieileen/SMRT/blob/master/simulate.zip)
 
@@ -48,3 +48,5 @@
 
 > We use six servers (72 CPU, 1536GB RAM) to complete the experiment.
 
+
+*** a ***

@@ -1,4 +1,4 @@
-``> # Progressive Approach for SNP Calling and Haplotype Assembly Using SMRT Data
+# Progressive Approach for SNP Calling and Haplotype Assembly Using SMRT Data
 
 
 ## Software
@@ -20,14 +20,13 @@
   * p5: chromosome ID;
 
 
-
-
 try program  on  small block
 
 instruction  system memory
 
 linux  our
 
+###
 
 ## SMRT Data
 

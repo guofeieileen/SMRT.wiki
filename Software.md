@@ -1,4 +1,4 @@
-# Progressive Approach for SNP Calling and Haplotype Assembly Using SMRT Data
+> # Progressive Approach for SNP Calling and Haplotype Assembly Using SMRT Data
 
 
 ## Software
@@ -48,7 +48,7 @@ info.snp
 simulate & real: chromosome 1 of NA12878 and NA24385
  
 
-
+> 
 ```
 aaa
 ```

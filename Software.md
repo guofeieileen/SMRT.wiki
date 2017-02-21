@@ -19,14 +19,16 @@
   * p5: chromosome ID
 
 
-try program  on  small block
+### Environment
 
-instruction  system memory
+* Red Hat Linux
 
-linux  our
+* Intel Xeon CPU
 
-###   
+* 32GB RAM
 
+We use six servers (72 CPU, 1536GB RAM) to complete the experiment.
+ 
 
 ## Data
 

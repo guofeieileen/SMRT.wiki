@@ -9,15 +9,15 @@
 
 3. Type command: java -Xmx5G run p1 p2 p3 p4 p5
 
-* p1: read block;
+  * p1: read block;
 
-* p2: [reference sequence](ftp://ftp.broadinstitute.org/pub/seq/references/Homo_sapiens_assembly19.fasta);
+  * p2: [reference sequence](ftp://ftp.broadinstitute.org/pub/seq/references/Homo_sapiens_assembly19.fasta);
 
-* p3: [snp database]();
+  * p3: [snp database]();
 
-* p4: result path;
+  * p4: result path;
 
-* p5: chromosome ID;
+  * p5: chromosome ID;
 
 
 

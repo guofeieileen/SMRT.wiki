@@ -21,7 +21,7 @@
 
 ### Environment
 
- * Red Hat Linux
+>  * Red Hat Linux
 
  * Intel Xeon CPU
 

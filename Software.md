@@ -32,9 +32,9 @@ We use six servers (72 CPU, 1536GB RAM) to complete the experiment.
 
 ## Data
 
-* PacBio sequencing data on NA12878 (Accession: SRX638310) is [here](ftp://ftp.ncbi.nlm.nih.gov/1000genomes/ftp/phase3/integrated_sv_map/supporting/pacbio/);
+* PacBio sequencing data on NA12878 (Accession: SRX638310) is [here](ftp://ftp.ncbi.nlm.nih.gov/1000genomes/ftp/phase3/integrated_sv_map/supporting/pacbio/)
 
-* NIST Human data on NA24385 (Ashkenazim Trio Son: HG002) is [here](ftp://ftp-trace.ncbi.nih.gov/giab/ftp/data/AshkenazimTrio/HG002_NA24385_son/PacBio_MtSinai_NIST/);
+* NIST Human data on NA24385 (Ashkenazim Trio Son: HG002) is [here](ftp://ftp-trace.ncbi.nih.gov/giab/ftp/data/AshkenazimTrio/HG002_NA24385_son/PacBio_MtSinai_NIST/)
 
 
 ## Output

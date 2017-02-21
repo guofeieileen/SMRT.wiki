@@ -1,6 +1,5 @@
 # Progressive Approach for SNP Calling and Haplotype Assembly Using SMRT Data
 
-
 ## Software
 
 1. Download software package: [run.class](https://github.com/guofeieileen/SMRT/blob/master/run.class);
@@ -46,6 +45,7 @@ info.snp
 
 simulate & real: chromosome 1 of NA12878 and NA24385
  
+java -Xmx5G -XX:-UseGCOverheadLimit run block.sam /public/fguo22/chr/chr0_org.fa /public/fguo22/dbsnp_138_b37/snp1.vcf result.txt 1
 
 > 
 ```

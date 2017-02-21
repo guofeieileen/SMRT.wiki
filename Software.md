@@ -6,7 +6,7 @@
 
 2. Download small example: [block.sam](https://github.com/guofeieileen/SMRT/blob/master/block.sam)
 
-3. Type command: java -Xmx5G run p1 p2 p3 p4 p5
+3. Type command: `java -Xmx5G run p1 p2 p3 p4 p5`
 
   * p1: read block
 

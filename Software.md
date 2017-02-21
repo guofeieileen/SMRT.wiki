@@ -52,4 +52,6 @@ simulate & real: chromosome 1 of NA12878 and NA24385
 ```
 **_aaa_**
 ```
-`  `
+**aaa**
+_aaa_
+`aaa`

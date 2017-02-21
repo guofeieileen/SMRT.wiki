@@ -48,5 +48,3 @@
 
 > We use six servers (72 CPU, 1536GB RAM) to complete the experiment.
 
-
-*** a ***

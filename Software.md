@@ -1,22 +1,17 @@
 # Progressive Approach for SNP Calling and Haplotype Assembly Using SMRT Data
 
-The
-
 1. Download software package: [run.class](https://github.com/guofeieileen/SMRT/blob/master/run.class);
 
-2. Download small example: [here](https://github.com/guofeieileen/SMRT/blob/master/example.zip);
+2. Download small example: [here](https://github.com/guofeieileen/SMRT/blob/master/block.sam);
 
-type the command
-1 download software
+3. Type command: java -Xmx5G run p1 p2 p3 p4 p5
 
-2 download small block
-
-3 mingling
-
-download software java
+p1: [read file](https://github.com/guofeieileen/SMRT/blob/master/block.sam)
+p2: [reference file](ftp://ftp.broadinstitute.org/pub/seq/references/Homo_sapiens_assembly19.fasta)			p3: [snp database]();
+p4: result path
+p5: chromosome ID 
 
 
-download read...
 
 
 try program  on  small block
@@ -37,22 +32,7 @@ dbsnp: dbSNP release Build 138 data
 2.Result
 
 simulate & real: chromosome 1 of NA12878 and NA24385
-
-3.code
-
-run.jar
-
-paramaters:
-
-long read data (block) file path
-
-reference file path
-
-SNP database file path
-
-result folder path
-
-chromosome ID
+ 
 
 
 ```

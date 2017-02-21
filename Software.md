@@ -41,7 +41,6 @@ linux  our
 
 2. Haplotype assembly: [group.mtx](https://github.com/guofeieileen/SMRT/blob/master/group.mtx)
 
-```
-Results for the simulation data: [chromosome 1](https://github.com/guofeieileen/SMRT/blob/master/simulate.zip)
-Results for the real data: [chromosome 1](https://github.com/guofeieileen/SMRT/blob/master/real.zip)
-```
+* Results for the simulation data: [chromosome 1](https://github.com/guofeieileen/SMRT/blob/master/simulate.zip)
+** Results for the real data: [chromosome 1](https://github.com/guofeieileen/SMRT/blob/master/real.zip)
+

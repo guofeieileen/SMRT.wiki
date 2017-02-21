@@ -1,5 +1,8 @@
 # Progressive Approach for SNP Calling and Haplotype Assembly Using SMRT Data
 
+
+### Software
+
 1. Download software package: [run.class](https://github.com/guofeieileen/SMRT/blob/master/run.class);
 
 2. Download small example: [here](https://github.com/guofeieileen/SMRT/blob/master/block.sam);
@@ -26,14 +29,14 @@ instruction  system memory
 linux  our
 
 
-## SMRT Data
+### SMRT Data
 
 1. PacBio sequencing data on NA12878 (Accession: SRX638310) is [here](ftp://ftp.ncbi.nlm.nih.gov/1000genomes/ftp/phase3/integrated_sv_map/supporting/pacbio/);
 
 2. NIST Human data on NA24385 (Ashkenazim Trio Son: HG002) is [here](ftp://ftp-trace.ncbi.nih.gov/giab/ftp/data/AshkenazimTrio/HG002_NA24385_son/PacBio_MtSinai_NIST/);
 
 
-## Result
+### Output
 
 correction.mtx
 group.mtx

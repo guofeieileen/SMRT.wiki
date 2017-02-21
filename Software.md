@@ -18,17 +18,22 @@
 
   * p5: chromosome ID
 
+4. Output
 
-### Environment
+  * SNP calling: [info.snp](https://github.com/guofeieileen/SMRT/blob/master/info.snp)
 
-> Red Hat Linux
+  * Haplotype assembly: [group.mtx](https://github.com/guofeieileen/SMRT/blob/master/group.mtx)
 
-> Intel Xeon CPU
+5. Environment
 
-> 32GB RAM
+  * Red Hat Linux
+
+  * Intel Xeon CPU
+
+  * 32GB RAM
 
 We use six servers (72 CPU, 1536GB RAM) to complete the experiment.
- 
+
 
 ## Data
 
@@ -37,13 +42,9 @@ We use six servers (72 CPU, 1536GB RAM) to complete the experiment.
 * NIST Human data on NA24385 (Ashkenazim Trio Son: HG002): [here](ftp://ftp-trace.ncbi.nih.gov/giab/ftp/data/AshkenazimTrio/HG002_NA24385_son/PacBio_MtSinai_NIST/)
 
 
-## Output
+## Result
 
-1. SNP calling: [info.snp](https://github.com/guofeieileen/SMRT/blob/master/info.snp)
+* Simulation data: [chromosome 1](https://github.com/guofeieileen/SMRT/blob/master/simulate.zip)
 
-2. Haplotype assembly: [group.mtx](https://github.com/guofeieileen/SMRT/blob/master/group.mtx)
-
-* Results for the simulation data: [chromosome 1](https://github.com/guofeieileen/SMRT/blob/master/simulate.zip)
-
-* Results for the real data: [chromosome 1](https://github.com/guofeieileen/SMRT/blob/master/real.zip)
+* Real data: [chromosome 1](https://github.com/guofeieileen/SMRT/blob/master/real.zip)
 

@@ -12,6 +12,9 @@ Our method can handle more than 200 million non-N bases on Chromosome 1 with 4 m
 
 ### Software
 
+To run our program, put the following files under the same directory: run.class, block.sam, Homo_sapiens_assembly19.fasta, 00-All.vcf.
+
+
 1. Download software package: [run.class](https://github.com/guofeieileen/SMRT/blob/master/run.class)
 
 2. Download small example: [block.sam](https://github.com/guofeieileen/SMRT/blob/master/block.sam)

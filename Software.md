@@ -20,6 +20,7 @@ To run our program, put following files under the same directory: run.class, blo
 
 3. Download reference sequence: [Homo_sapiens_assembly19.fasta](ftp://ftp.broadinstitute.org/pub/seq/references/Homo_sapiens_assembly19.fasta)
 
+and 
 4. Download dbSNP: [00-All.vcf](ftp://ftp.ncbi.nlm.nih.gov/snp/organisms/human_9606/VCF/00-All.vcf.gz)
 
 

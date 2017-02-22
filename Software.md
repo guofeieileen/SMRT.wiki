@@ -25,18 +25,18 @@ To run the software, try command: `java -Xmx5G run block.sam Homo_sapiens_assemb
 
 The output contains two files under the same directory: info.snp and group.mtx
 
-  * SNP calling: [info.snp](https://github.com/guofeieileen/SMRT/blob/master/info.snp)
+   * SNP calling: [info.snp](https://github.com/guofeieileen/SMRT/blob/master/info.snp)
 
-  * Haplotype assembly: [group.mtx](https://github.com/guofeieileen/SMRT/blob/master/group.mtx)
+   * Haplotype assembly: [group.mtx](https://github.com/guofeieileen/SMRT/blob/master/group.mtx)
 
 
 Environment
 
-  * Linux
+   * Linux
 
-  * Intel Xeon CPU
+   * Intel Xeon CPU
 
-  * 32GB RAM
+   * 32GB RAM
 
 
 ### Data

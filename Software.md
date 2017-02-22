@@ -4,8 +4,8 @@
 ### About
 
 We develop a progressive approach for SNP calling and haplotype assembly that works very well for SMRT data. 
-
 Our method takes a set of pre-aligned reads, the reference sequence, dbSNP and chromosome ID (1-22) as its input. The output contains two files, named info.snp and group.mtx.
+
 
 can handle more than 200 million non-N bases on Chromosome 1 with 4 million reads, more than 100 blocks, each of which contains 2 million bases and more than 3000 SNP sites on average.
 

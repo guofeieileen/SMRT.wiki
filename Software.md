@@ -1,5 +1,11 @@
 # Progressive Approach for SNP Calling and Haplotype Assembly Using SMRT Data
 
+
+### About
+
+We develop a progressive approach for SNP calling and haplotype assembly that works very well for SMRT data. Our method can handle more than 200 million non-N bases on Chromosome 1 with 4 million reads, more than 100 blocks, each of which contains 2 million bases and more than 3000 SNP sites on average.
+
+
 ### Software
 
 1. Download software package: [run.class](https://github.com/guofeieileen/SMRT/blob/master/run.class)

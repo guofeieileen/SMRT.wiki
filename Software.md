@@ -23,20 +23,9 @@ To run our program, put following files under the same directory: run.class, blo
 4. Download dbSNP: [00-All.vcf](ftp://ftp.ncbi.nlm.nih.gov/snp/organisms/human_9606/VCF/00-All.vcf.gz)
 
 
+To run the software, try command: `java -Xmx5G run block.sam Homo_sapiens_assembly19.fasta 00-All.vcf `
 
-To run the software, try command: `java -Xmx5G run block.sam Homo_sapiens_assembly19.fasta 00-All.vcf p4 p5`
-
-  * p1: pre-aligned reads in a block
-
-  * p2: [reference sequence (also required by our program)](ftp://ftp.broadinstitute.org/pub/seq/references/Homo_sapiens_assembly19.fasta)
-
-  * p3: [dbSNP](ftp://ftp.ncbi.nlm.nih.gov/snp/organisms/human_9606/VCF/00-All.vcf.gz)
-
-  * p4: chromosome ID (1-22)
-
-  * p5: result path
-
-4. Output
+The output contains two files info.snp and group.mtx in the same directory:
 
   * SNP calling: [info.snp](https://github.com/guofeieileen/SMRT/blob/master/info.snp)
 

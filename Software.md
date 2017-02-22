@@ -4,9 +4,7 @@
 ### About
 
 We develop a progressive approach for SNP calling and haplotype assembly that works very well for SMRT data. 
-
 Our method takes a set of pre-aligned reads, the reference sequence, dbSNP and chromosome ID (1-22) as its input. The output contains two files, named info.snp and group.mtx.
-
 Our method can handle more than 200 million non-N bases on Chromosome 1 with 4 million reads, more than 100 blocks, each of which contains 2 million bases and more than 3000 SNP sites on average.
 
 
@@ -25,7 +23,7 @@ To run our program, put following files under the same directory: run.class, blo
 To run the software, try command: `java -Xmx5G run block.sam Homo_sapiens_assembly19.fasta 00-All.vcf 1`
 
 
-The output contains two files info.snp and group.mtx in the same directory:
+The output contains two files under the same directory: info.snp and group.mtx
 
   * SNP calling: [info.snp](https://github.com/guofeieileen/SMRT/blob/master/info.snp)
 

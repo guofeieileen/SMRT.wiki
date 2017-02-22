@@ -22,8 +22,8 @@ To run our program, put following files under the same directory: run.class, blo
 
 4. Download dbSNP: [00-All.vcf](ftp://ftp.ncbi.nlm.nih.gov/snp/organisms/human_9606/VCF/00-All.vcf.gz)
 
+To run the software, try command: `java -Xmx5G run block.sam Homo_sapiens_assembly19.fasta 00-All.vcf 1`
 
-To run the software, try command: `java -Xmx5G run block.sam Homo_sapiens_assembly19.fasta 00-All.vcf `
 
 The output contains two files info.snp and group.mtx in the same directory:
 
@@ -31,9 +31,10 @@ The output contains two files info.snp and group.mtx in the same directory:
 
   * Haplotype assembly: [group.mtx](https://github.com/guofeieileen/SMRT/blob/master/group.mtx)
 
-5. Environment
 
-  * Red Hat Linux
+Environment
+
+  * Linux
 
   * Intel Xeon CPU
 

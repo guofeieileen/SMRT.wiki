@@ -12,14 +12,19 @@ Our method can handle more than 200 million non-N bases on Chromosome 1 with 4 m
 
 ### Software
 
-To run our program, put the following files under the same directory: run.class, block.sam, Homo_sapiens_assembly19.fasta, 00-All.vcf.
-
+To run our program, put following files under the same directory: run.class, block.sam, Homo_sapiens_assembly19.fasta, 00-All.vcf, where run.class is the executible file, block.sam the pre-aligned reads in a block, Homo_sapiens_assembly19.fasta the reference sequence, 00-ALL.vcf the dbSNP.
 
 1. Download software package: [run.class](https://github.com/guofeieileen/SMRT/blob/master/run.class)
 
 2. Download small example: [block.sam](https://github.com/guofeieileen/SMRT/blob/master/block.sam)
 
-3. To run the software, try command: `java -Xmx5G run block.sam p2 p3 p4 p5`
+3. Download reference sequence: [Homo_sapiens_assembly19.fasta](ftp://ftp.broadinstitute.org/pub/seq/references/Homo_sapiens_assembly19.fasta)
+
+4. Download dbSNP: [00-All.vcf](ftp://ftp.ncbi.nlm.nih.gov/snp/organisms/human_9606/VCF/00-All.vcf.gz)
+
+
+
+To run the software, try command: `java -Xmx5G run block.sam Homo_sapiens_assembly19.fasta 00-All.vcf p4 p5`
 
   * p1: pre-aligned reads in a block
 

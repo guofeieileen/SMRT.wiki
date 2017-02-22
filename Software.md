@@ -18,7 +18,7 @@ We develop a progressive approach for SNP calling and haplotype assembly that wo
 
   * p2: [reference sequence](ftp://ftp.broadinstitute.org/pub/seq/references/Homo_sapiens_assembly19.fasta)
 
-  * p3: [snp database](ftp://ftp.ncbi.nlm.nih.gov/snp/organisms/human_9606/VCF/)
+  * p3: [snp database](ftp://ftp.ncbi.nlm.nih.gov/snp/organisms/human_9606/VCF/00-All.vcf.gz)
 
   * p4: result path
 
@@ -41,7 +41,7 @@ We develop a progressive approach for SNP calling and haplotype assembly that wo
 
 ### Data
 
-* PacBio sequencing data on NA12878 (Accession: SRX638310): [here](ftp://ftp.ncbi.nlm.nih.gov/1000genomes/ftp/phase3/integrated_sv_map/supporting/pacbio/)
+* PacBio sequencing data on NA12878 (Accession: SRX638310): [here](ftp://ftp.ncbi.nlm.nih.gov/1000genomes/ftp/phase3/integrated_sv_map/supporting/NA12878/pacbio/)
 
 * NIST Human data on NA24385 (Ashkenazim Trio Son: HG002): [here](ftp://ftp-trace.ncbi.nih.gov/giab/ftp/data/AshkenazimTrio/HG002_NA24385_son/PacBio_MtSinai_NIST/)
 

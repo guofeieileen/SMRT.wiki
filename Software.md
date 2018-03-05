@@ -50,6 +50,5 @@ Environment
 
 * Simulation data: [chromosome 1](https://github.com/guofeieileen/SMRT/blob/master/simulate.zip)
 
-* Real data: [chromosome 1](https://github.com/guofeieileen/SMRT/blob/master/real.zip)
 
 > We use six servers (72 CPU, 1536GB RAM) to complete the experiment.

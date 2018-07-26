@@ -20,7 +20,7 @@ To run our program, put the following files under the same directory: run.class,
 
 4. Download dbSNP: [00-All.vcf](ftp://ftp.ncbi.nlm.nih.gov/snp/organisms/human_9606/VCF/00-All.vcf.gz)
 
-Try command: `java -Xmx5G run block.sam Homo_sapiens_assembly19.fasta 00-All.vcf /result/ 1`
+Try command: `java -Xmx5G run block.sam Homo_sapiens_assembly19.fasta 00-All.vcf result/ 1`
 
 
 The output contains two files under the same directory: info.snp and group.mtx

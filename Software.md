@@ -22,7 +22,8 @@ To run our program, put the following files under the same directory: run.class,
 
 Try command: `java -Xmx5G run block.sam Homo_sapiens_assembly19.fasta 00-All.vcf /result/ 1`
 
-Share Data: [Link](https://pan.baidu.com/s/13BH1y3WdQ-dy1ofU-lDJ7g), Password: akvm
+Share Data: [Link:akvm](https://pan.baidu.com/s/13BH1y3WdQ-dy1ofU-lDJ7g)
+
 
 The output contains two files under the same directory: info.snp and group.mtx
 
